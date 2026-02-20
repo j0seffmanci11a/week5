@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Reminder List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Task Reminder List</h1>
+    <div id="filter-controls">
+        <button id="filter-all" class="filter-btn active">All Tasks</button>
+        <button id="filter-pending" class="filter-btn">Pending</button>
+        <button id="filter-completed" class="filter-btn">Completed</button>
+        <button id="clear-all" class="danger-btn">Clear All</button>
+    </div>
+    <form id="task-form">
+        <input type="text" id="task-title" placeholder="Enter task title" required>
+        <textarea id="task-description" placeholder="Enter task description"></textarea>
+        <input type="datetime-local" id="task-due-date">
+        <button type="submit">Add Task</button>
+    </form>
+    <div id="task-list"></div>
+    <script src="script.js"></script>
+</body>
+</html>
